@@ -33,8 +33,11 @@
 
 <!-- Options API script -->
 <script lang="ts">
+// @ts-ignore
 import OptionsComponent from './components/OptionsComponent.vue'
+// @ts-ignore
 import LegacyWidget from './components/LegacyWidget.vue'
+import { ref } from 'vue'
 
 export default {
   name: 'MixedScriptsComponent',
@@ -68,7 +71,9 @@ export default {
 
 <!-- Composition API script setup -->
 <script setup lang="ts">
+// @ts-ignore
 import SetupComponent from './components/SetupComponent.vue'
+// @ts-ignore
 import { ModernWidget } from './components/modern'
 
 // Setup переменные

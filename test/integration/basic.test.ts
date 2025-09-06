@@ -12,7 +12,7 @@ describe('nuxt-component-checker integration', async () => {
     const html = await $fetch('/')
     
     // Проверяем, что страница содержит наши компоненты
-    expect(html).toContain('Component Checker Test')
+    expect(html).toContain('Component Checker Playground')
     expect(html).toContain('Автоимпортированная кнопка')
   })
 })

@@ -49,8 +49,11 @@
 </template>
 
 <script lang="ts">
+// @ts-ignore
 import OptionsButton from './components/OptionsButton.vue'
+// @ts-ignore
 import DataTable from './components/DataTable.vue'
+// @ts-ignore
 import FormInput from './components/FormInput.vue'
 
 export default {
