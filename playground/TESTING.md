@@ -1,6 +1,6 @@
 # 🧪 Component Checker Playground
 
-Этот playground предназначен для тестирования модуля `nuxt-component-checker` на реальном Nuxt приложении.
+Этот playground предназначен для тестирования модуля `nuxt-auto-import-checker` на реальном Nuxt приложении.
 
 ## 🚀 Запуск
 

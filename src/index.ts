@@ -8,7 +8,7 @@ import { formatResults } from './helpers/result-formatter'
 
 export default defineNuxtModule<ModuleOptions>({
 	meta: {
-		name: 'nuxt-component-checker',
+		name: 'nuxt-auto-import-checker',
 		configKey: 'componentChecker',
 		compatibility: {
 			nuxt: '^3.0.0 || ^4.0.0'

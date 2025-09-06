@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 import { fileURLToPath } from 'node:url'
 import { setup, $fetch } from '@nuxt/test-utils'
 
-describe('nuxt-component-checker integration', async () => {
+describe('nuxt-auto-import-checker integration', async () => {
   await setup({
     rootDir: fileURLToPath(new URL('../../playground', import.meta.url)),
   })

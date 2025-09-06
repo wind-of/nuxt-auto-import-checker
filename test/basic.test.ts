@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 
-describe('nuxt-component-checker module structure', () => {
+describe('nuxt-auto-import-checker module structure', () => {
   it('should export types correctly', () => {
     // Тестируем что типы экспортируются
     const types = ['ModuleOptions', 'ComponentUsage']

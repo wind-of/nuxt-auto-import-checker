@@ -18,13 +18,13 @@ Nuxt модуль для обнаружения использования ав�
 
 ```bash
 # npm
-npm install nuxt-component-checker
+npm install nuxt-auto-import-checker
 
 # yarn
-yarn add nuxt-component-checker
+yarn add nuxt-auto-import-checker
 
 # pnpm
-pnpm add nuxt-component-checker
+pnpm add nuxt-auto-import-checker
 ```
 
 ## Использование
@@ -34,7 +34,7 @@ pnpm add nuxt-component-checker
 ```typescript
 export default defineNuxtConfig({
   modules: [
-    'nuxt-component-checker'
+    'nuxt-auto-import-checker'
   ],
   
   // Опциональная конфигурация
@@ -123,14 +123,14 @@ npm run test
 [MIT](./LICENSE)
 
 <!-- Badges -->
-[npm-version-src]: https://img.shields.io/npm/v/nuxt-component-checker/latest.svg?style=flat&colorA=18181B&colorB=28CF8D
-[npm-version-href]: https://npmjs.com/package/nuxt-component-checker
+[npm-version-src]: https://img.shields.io/npm/v/nuxt-auto-import-checker/latest.svg?style=flat&colorA=18181B&colorB=28CF8D
+[npm-version-href]: https://npmjs.com/package/nuxt-auto-import-checker
 
-[npm-downloads-src]: https://img.shields.io/npm/dm/nuxt-component-checker.svg?style=flat&colorA=18181B&colorB=28CF8D
-[npm-downloads-href]: https://npmjs.com/package/nuxt-component-checker
+[npm-downloads-src]: https://img.shields.io/npm/dm/nuxt-auto-import-checker.svg?style=flat&colorA=18181B&colorB=28CF8D
+[npm-downloads-href]: https://npmjs.com/package/nuxt-auto-import-checker
 
-[license-src]: https://img.shields.io/npm/l/nuxt-component-checker.svg?style=flat&colorA=18181B&colorB=28CF8D
-[license-href]: https://npmjs.com/package/nuxt-component-checker## Archite
+[license-src]: https://img.shields.io/npm/l/nuxt-auto-import-checker.svg?style=flat&colorA=18181B&colorB=28CF8D
+[license-href]: https://npmjs.com/package/nuxt-auto-import-checker## Archite
 cture
 
 The module is organized into a clean, modular structure:
