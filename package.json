@@ -1,5 +1,5 @@
 {
-  "name": "nuxt-component-checker",
+  "name": "nuxt-auto-import-checker",
   "version": "1.0.0",
   "description": "Nuxt module for detecting auto-imported components usage in templates",
   "main": "./dist/module.mjs",
@@ -47,14 +47,14 @@
     "development",
     "debugging"
   ],
-  "author": "Your Name <your.email@example.com>",
+  "author": "Nasrutdin Minatullaev <developer.minatullaev@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/nuxt-component-checker.git"
+    "url": "git+https://github.com/wind-of/nuxt-auto-import-checker.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/nuxt-component-checker/issues"
+    "url": "https://github.com/wind-of/nuxt-auto-import-checker/issues"
   },
-  "homepage": "https://github.com/yourusername/nuxt-component-checker#readme"
+  "homepage": "https://github.com/wind-of/nuxt-auto-import-checker#readme"
 }
