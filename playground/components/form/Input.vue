@@ -1,20 +1,13 @@
 <template>
   <input 
     class="form-input" 
-    :value="modelValue"
-    @input="$emit('update:modelValue', $event.target.value)"
+    v-model="modelValue"
     v-bind="$attrs"
   />
 </template>
 
 <script setup lang="ts">
-defineProps<{
-  modelValue?: string
-}>()
-
-defineEmits<{
-  'update:modelValue': [value: string]
-}>()
+const modelValue = defineModel()
 </script>
 
 <style scoped>
