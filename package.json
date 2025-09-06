@@ -12,10 +12,11 @@
     "dev": "nuxi dev playground",
     "dev:build": "nuxi build playground",
     "dev:prepare": "nuxi prepare playground",
-    "release": "npm run build && changelogen --release && npm publish && git push --follow-tags",
+    "release": "npm run build && npm run test && changelogen --release && npm publish && git push --follow-tags",
     "lint": "eslint .",
     "test": "vitest run",
-    "test:watch": "vitest watch"
+    "test:watch": "vitest watch",
+    "test:integration": "vitest run --config vitest.integration.config.ts"
   },
   "dependencies": {
     "@nuxt/kit": "^3.14.0",
