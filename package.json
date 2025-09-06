@@ -1,0 +1,59 @@
+{
+  "name": "nuxt-component-checker",
+  "version": "1.0.0",
+  "description": "Nuxt module for detecting auto-imported components usage in templates",
+  "main": "./dist/module.mjs",
+  "types": "./dist/types.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "unbuild",
+    "dev": "nuxi dev playground",
+    "dev:build": "nuxi build playground",
+    "dev:prepare": "nuxi prepare playground",
+    "release": "npm run build && changelogen --release && npm publish && git push --follow-tags",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest watch"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^3.14.0",
+    "@vue/compiler-sfc": "^3.5.0",
+    "@babel/parser": "^7.25.0",
+    "@babel/types": "^7.25.0"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "latest",
+    "@nuxt/eslint-config": "^0.2.0",
+    "@nuxt/module-builder": "^0.8.0",
+    "@nuxt/schema": "^3.14.0",
+    "@nuxt/test-utils": "^3.14.0",
+    "@types/node": "^22.0.0",
+    "changelogen": "^0.5.0",
+    "eslint": "^9.0.0",
+    "nuxt": "^3.14.0",
+    "typescript": "latest",
+    "vitest": "^2.0.0",
+    "unbuild": "^2.0.0"
+  },
+  "keywords": [
+    "nuxt",
+    "nuxt-module",
+    "vue",
+    "components",
+    "auto-import",
+    "development",
+    "debugging"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/nuxt-component-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/nuxt-component-checker/issues"
+  },
+  "homepage": "https://github.com/yourusername/nuxt-component-checker#readme"
+}
