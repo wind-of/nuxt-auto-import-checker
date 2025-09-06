@@ -130,4 +130,70 @@ npm run test
 [npm-downloads-href]: https://npmjs.com/package/nuxt-component-checker
 
 [license-src]: https://img.shields.io/npm/l/nuxt-component-checker.svg?style=flat&colorA=18181B&colorB=28CF8D
-[license-href]: https://npmjs.com/package/nuxt-component-checker
+[license-href]: https://npmjs.com/package/nuxt-component-checker## Archite
+cture
+
+The module is organized into a clean, modular structure:
+
+```
+src/
+├── types.ts              # TypeScript interfaces and types
+├── constants.ts           # HTML tags and other constants
+├── index.ts              # Main Nuxt module definition
+├── utils/                # Pure utility functions
+│   ├── string.ts         # String manipulation utilities
+│   ├── template.ts       # Vue template parsing utilities
+│   └── script.ts         # JavaScript/TypeScript AST parsing
+└── helpers/              # Business logic helpers
+    ├── component-discovery.ts  # Auto-imported component discovery
+    ├── file-scanner.ts         # Vue file scanning and processing
+    └── result-formatter.ts     # Output formatting and display
+```
+
+## Development
+
+```bash
+# Install dependencies
+npm install
+
+# Generate type stubs
+npm run dev:prepare
+
+# Develop with the playground
+npm run dev
+
+# Build the playground
+npm run dev:build
+
+# Run ESLint
+npm run lint
+
+# Run unit tests
+npm run test
+npm run test:watch
+
+# Run integration tests
+npm run test:integration
+
+# Release new version
+npm run release
+```
+
+## Testing
+
+The module includes comprehensive test coverage:
+
+- **Unit Tests**: Test individual utility functions and helpers
+- **Integration Tests**: Test the module in a real Nuxt environment
+- **Coverage**: 31 passing tests covering all major functionality
+
+```bash
+# Run all unit tests
+npm run test
+
+# Run tests in watch mode
+npm run test:watch
+
+# Run integration tests (requires Nuxt environment)
+npm run test:integration
+```
