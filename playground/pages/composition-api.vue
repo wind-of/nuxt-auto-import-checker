@@ -80,7 +80,7 @@ export default defineComponent({
       default: 'Composition API Test'
     },
     items: {
-      type: Array,
+      type: Array as () => { id: number; name: string }[],
       default: () => [
         { id: 1, name: 'Item 1' },
         { id: 2, name: 'Item 2' },

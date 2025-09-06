@@ -109,6 +109,8 @@ export default {
 
 <!-- Composition API script setup -->
 <script setup lang="ts">
+import { ref } from 'vue';
+
 // Имитируем импорты (компоненты не существуют)
 // import SetupComponent from './components/SetupComponent.vue'
 // import { ModernWidget } from './components/modern'

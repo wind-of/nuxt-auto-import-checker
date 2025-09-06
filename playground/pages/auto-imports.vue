@@ -112,6 +112,8 @@
 </template>
 
 <script setup lang="ts">
+import { ref } from 'vue'
+
 // Состояние для автоимпортов
 const autoImportComponent = ref('TestButton')
 const lazyComponent = ref('UserCard')

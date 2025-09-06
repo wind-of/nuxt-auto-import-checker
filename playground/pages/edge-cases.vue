@@ -55,7 +55,7 @@
         v-bind="dynamicProps"
         v-on="eventHandlers"
       />
-      <DynamicAttributes v-bind="{ ...props, ...moreProps }" />
+      <DynamicAttributes v-bind="moreProps" />
     </div>
     
     <div class="section">
@@ -91,6 +91,8 @@
 </template>
 
 <script setup lang="ts">
+import { computed, reactive, ref } from 'vue'
+
 // Состояние для тестирования
 const showComplex = ref(true)
 const isEnabled = ref(true)

@@ -116,6 +116,8 @@
 </template>
 
 <script setup lang="ts">
+import { ref } from 'vue'
+
 // Reactive data
 const testInput = ref('')
 const selectedOption = ref('')

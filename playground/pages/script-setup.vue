@@ -55,6 +55,8 @@
 </template>
 
 <script setup lang="ts">
+import { reactive, ref } from 'vue';
+
 // Имитируем импорты (компоненты не существуют, но это покажет как модуль их обрабатывает)
 // import ImportedButton from './components/ImportedButton.vue'
 // import { CustomIcon } from './components/icons'

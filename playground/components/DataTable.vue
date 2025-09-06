@@ -23,11 +23,11 @@ export default {
   
   props: {
     data: {
-      type: Array,
+      type: Array as () => { [key: string]: any }[], 
       default: () => []
     },
     columns: {
-      type: Array,
+      type: Array as () => string[], 
       default: () => ['id', 'name']
     }
   }

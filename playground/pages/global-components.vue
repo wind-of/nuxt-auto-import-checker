@@ -68,6 +68,8 @@
 </template>
 
 <script setup lang="ts">
+import { ref, defineAsyncComponent } from 'vue'
+
 const dynamicComponent = ref('TestButton')
 const showTransition = ref(true)
 const items = ref([

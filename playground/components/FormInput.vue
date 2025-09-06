@@ -5,9 +5,8 @@
       :id="inputId"
       class="form-input" 
       :type="type"
-      :value="modelValue"
       :placeholder="placeholder"
-      @input="$emit('update:modelValue', $event.target.value)"
+      v-model="modelValue"
       v-bind="$attrs"
     />
   </div>
@@ -15,15 +14,11 @@
 
 <script setup lang="ts">
 defineProps<{
-  modelValue?: string
   type?: string
   label?: string
   placeholder?: string
 }>()
-
-defineEmits<{
-  'update:modelValue': [value: string]
-}>()
+const c = defineModel()
 
 // Генерируем уникальный ID для input
 const inputId = `input-${Math.random().toString(36).substr(2, 9)}`

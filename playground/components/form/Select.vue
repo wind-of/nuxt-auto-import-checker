@@ -4,8 +4,7 @@
     <select 
       :id="selectId"
       class="form-select" 
-      :value="modelValue"
-      @change="$emit('update:modelValue', $event.target.value)"
+      v-model="modelValue"
     >
       <option v-if="placeholder" value="" disabled>{{ placeholder }}</option>
       <option 
@@ -26,15 +25,11 @@ interface Option {
 }
 
 defineProps<{
-  modelValue?: string | number
   options: Option[]
   label?: string
   placeholder?: string
 }>()
-
-defineEmits<{
-  'update:modelValue': [value: string]
-}>()
+const modelValue = defineModel()
 
 const selectId = `select-${Math.random().toString(36).substr(2, 9)}`
 </script>
