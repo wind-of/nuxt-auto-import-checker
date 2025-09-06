@@ -37,6 +37,17 @@ describe('findCustomTags', () => {
     expect(result).toEqual(['test-button', 'user-card'])
   })
 
+  it('should handle components with underscores', () => {
+    const template = `
+      <div>
+        <Component_With_Underscores />
+        <snake_case_component />
+      </div>
+    `
+    const result = findCustomTags(template)
+    expect(result).toEqual(['Component_With_Underscores', 'snake_case_component'])
+  })
+
   it('should handle empty template', () => {
     const result = findCustomTags('')
     expect(result).toEqual([])

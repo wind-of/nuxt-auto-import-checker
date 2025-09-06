@@ -5,7 +5,8 @@ import { HTML_TAGS } from '../constants'
  */
 export function findCustomTags(template: string): string[] {
   const tags = new Set<string>()
-  const regex = /<([a-zA-Z][a-zA-Z0-9\-]*)/g
+  // Поддерживаем буквы, цифры, дефисы и подчеркивания
+  const regex = /<([a-zA-Z][a-zA-Z0-9\-_]*)/g
   let match
 
   while ((match = regex.exec(template)) !== null) {

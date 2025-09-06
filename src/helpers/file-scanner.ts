@@ -4,6 +4,7 @@ import { parse } from '@vue/compiler-sfc'
 import type { ComponentUsage, ModuleOptions } from '../types'
 import { findCustomTags, findDynamicComponentUsages } from '../utils/template'
 import { findImportedIdentifiers } from '../utils/script'
+import { isComponentAutoImported } from '../utils/string'
 
 /**
  * Обрабатывает один Vue файл и возвращает найденные компоненты
@@ -22,15 +23,26 @@ export function processVueFile(
 
     const template = descriptor.template?.content
     const isScriptSetup = !!descriptor.scriptSetup
-    const scriptContent = descriptor.scriptSetup?.content || descriptor.script?.content
+    const scriptSetupContent = descriptor.scriptSetup?.content
+    const scriptContent = descriptor.script?.content
 
     if (!template) return results
 
     const usedTags = findCustomTags(template)
     const dynamicComponents = findDynamicComponentUsages(template)
-    const availableInTemplate = scriptContent
-      ? findImportedIdentifiers(scriptContent, isScriptSetup)
-      : []
+    
+    // Обрабатываем оба скрипта если есть
+    let availableInTemplate: string[] = []
+    
+    if (scriptSetupContent) {
+      // Для script setup получаем импорты и переменные
+      availableInTemplate.push(...findImportedIdentifiers(scriptSetupContent, true))
+    }
+    
+    if (scriptContent) {
+      // Для обычного script получаем зарегистрированные компоненты
+      availableInTemplate.push(...findImportedIdentifiers(scriptContent, false))
+    }
 
     if (options.verbose && (usedTags.length > 0 || dynamicComponents.length > 0)) {
       console.log(`📄 Файл: ${filePath}`)
@@ -42,7 +54,7 @@ export function processVueFile(
     // Обрабатываем динамические компоненты
     for (const componentName of dynamicComponents) {
       if (!availableInTemplate.includes(componentName)) {
-        const isAutoImported = autoImportedComponents.has(componentName)
+        const isAutoImported = isComponentAutoImported(componentName, autoImportedComponents)
         const isRegistered = registeredComponents.has(componentName)
         const isUnknown = !isAutoImported && !isRegistered
         
@@ -61,7 +73,7 @@ export function processVueFile(
     // Проверяем каждый использованный тег
     for (const tag of usedTags) {
       if (!importedSet.has(tag)) {
-        const isAutoImported = autoImportedComponents.has(tag)
+        const isAutoImported = isComponentAutoImported(tag, autoImportedComponents)
         const isRegistered = registeredComponents.has(tag)
         const isUnknown = !isAutoImported && !isRegistered
         

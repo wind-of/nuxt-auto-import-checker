@@ -9,5 +9,6 @@ export const HTML_TAGS = new Set([
   'main', 'svg', 'path', 'rect', 'd', 'g', 'text', 'use',
   'pattern', 'defs', 'line', 'circle', 'marker', 'clipPath',
   'mask', 'animate', 'animateMotion', 'animateTransform',
-  'polygon', 'u', 'component' // Vue динамический компонент
+  'polygon', 'u', 'component', // Vue динамический компонент
+  'data', 'time', 'output', 'template' // Дополнительные HTML теги
 ])
